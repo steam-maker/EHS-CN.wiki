@@ -29,9 +29,9 @@ vi
 
 按下回车以后我们可以看见一个新的页面：
 
-![vim](vim.png)
+![vim](https://com.tritry.net/public/VeroniqueSoleil/2016/04/08/vim.png)
 
-这个页面就是需要使用方言的地方。（`vi`这个指令大家可以联系一下[Vim与Vi](https://com.tritry.net/public/VeroniqueSoleil/2016/04/08/vim.png)）
+这个页面就是需要使用方言的地方。（`vi`这个指令大家可以联系一下[Vim与Vi](https://github.com/steam-maker/EHS-CN/wiki/vim)）
 
 进入这个页面以后，我们可以温习一下[上一章](https://github.com/steam-maker/EHS-CN/wiki/vim)中介绍过的方言：
 
