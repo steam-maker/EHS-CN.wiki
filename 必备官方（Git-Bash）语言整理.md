@@ -54,11 +54,11 @@
 
 * **rm -rfv FolderName**：删除文件夹及文件夹中所有内容，并显示结果
 
-  ![rfv](rfv.png)
+  ![rfv](https://com.tritry.net/public/VeroniqueSoleil/2016/04/12/rfv.png)
   
   顺便讲一个关于`rm -rf`的段子：
   
-  ![段子](段子.png)
+  ![段子](https://com.tritry.net/public/VeroniqueSoleil/2016/04/12/段子.png)
 
 * **git push**：将你在Git Bash上做好的文件等加到GitHub上（和`git pull`一样，再次强调）
   
