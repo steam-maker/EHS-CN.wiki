@@ -44,9 +44,12 @@
   ![pictureaddress](https://cloud.githubusercontent.com/assets/16900377/15090381/f74ba6b2-1458-11e6-8aed-66f8b65886d8.png)
 
 ---
-> 以下请点`铅笔`自行琢磨：
 
 ### 代码
+在代码段落的前、后，分别插入``` ，如下图所示：    
+![code](https://cloud.githubusercontent.com/assets/4545602/16578246/13653f10-42cc-11e6-8a59-8c113ca62353.png)
+>也可点`Edit`自行琢磨：
+
 ```
 <head>
   <body>
