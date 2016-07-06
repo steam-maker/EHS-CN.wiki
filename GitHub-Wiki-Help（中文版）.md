@@ -8,28 +8,45 @@
 # 在线添加wiki页
 通过web界面您可以直接添加新的wiki页面到存储库。
 - 1 在GitHub上,导航到存储库的主页。
+
 ![](https://cloud.githubusercontent.com/assets/18636828/16561727/5ca1ba2c-422d-11e6-9b82-d476fcd364a2.png) 
 - 2 点击您的存储库 → 选择一个需要添加wiki页面的存储库 → 点击wiki
+
 ![点击您的存储库](https://cloud.githubusercontent.com/assets/18636828/16561743/6f0490cc-422d-11e6-8428-ba0aa51dc2c9.png)
+
 ![点击wiki](https://help.github.com/assets/images/help/wiki/wiki_menu_link.png)
 - 3 在右上角菜单栏中，单击新页面。
+
 ![](https://help.github.com/assets/images/help/wiki/wiki_new_page_button.png)
 - 4 Wiki页面可以包含任何GitHub支持的标记。默认选择是markdown,但您可以使用顶部工具栏中的“编辑模式”的下拉菜单切换到不同的标记语言。
+
 ![](https://help.github.com/assets/images/help/wiki/wiki_dropdown_markup.gif)
 - 5 使用文本编辑器添加页面的内容。您还可以使用顶部一个所见即所得编辑器的工具栏输入文本。
+
 ![](https://help.github.com/assets/images/help/wiki/wiki_wysiwyg.png)
 - 6 底部可输入一个描述你添加的新文件的提交消息。
+
 ![](https://help.github.com/assets/images/help/wiki/wiki_commit_message.png)
 - 7 接着保存即可。
 
 #在线编辑wiki页
 你可以使用web界面直接编辑你的库中wiki页面。
-- 1 在页面的右上角,点击你的资料头像，接着点击“your profile”。![](https://help.github.com/assets/images/help/profile/top_right_avatar.png)
-- 2 在你的个人资料页面上,单击“存储库”选项卡,然后单击您的需要修改的存储库的名称。![](https://help.github.com/assets/images/help/profile/profile_repositories_tab.png)
-- 3 在您的存储库名称,点击Wiki。![](https://help.github.com/assets/images/help/wiki/wiki_menu_link.png)
-- 4 使用wiki侧边栏,导航到你想改变的页面,然后单击右上角“编辑”。![](https://help.github.com/assets/images/help/wiki/wiki_edit_page_button.png)
+- 1 在页面的右上角,点击你的资料头像，接着点击“your profile”。
+
+![](https://help.github.com/assets/images/help/profile/top_right_avatar.png)
+- 2 在你的个人资料页面上,单击“存储库”选项卡,然后单击您的需要修改的存储库的名称。
+
+![](https://help.github.com/assets/images/help/profile/profile_repositories_tab.png)
+- 3 在您的存储库名称,点击Wiki。
+
+![](https://help.github.com/assets/images/help/wiki/wiki_menu_link.png)
+- 4 使用wiki侧边栏,导航到你想改变的页面,然后单击右上角“编辑”。
+
+![](https://help.github.com/assets/images/help/wiki/wiki_edit_page_button.png)
 - 5 使用文本编辑器添加页面的内容。您还可以使用顶部一个所见即所得编辑器的工具栏输入文本。
+
 ![](https://help.github.com/assets/images/help/wiki/wiki_wysiwyg.png)
 - 6 底部可输入一个描述你添加的新文件的提交消息。
+
 ![](https://help.github.com/assets/images/help/wiki/wiki_commit_message.png)
 - 7 接着保存即可。
