@@ -21,3 +21,15 @@
 - 6 底部可输入一个描述你添加的新文件的提交消息。
 ![](https://help.github.com/assets/images/help/wiki/wiki_commit_message.png)
 - 7 接着保存即可。
+
+#在线编辑wiki页
+你可以使用web界面直接编辑你的库中wiki页面。
+- 1 在页面的右上角,点击你的资料头像，接着点击“your profile”。![](https://help.github.com/assets/images/help/profile/top_right_avatar.png)
+- 2 在你的个人资料页面上,单击“存储库”选项卡,然后单击您的需要修改的存储库的名称。![](https://help.github.com/assets/images/help/profile/profile_repositories_tab.png)
+- 3 在您的存储库名称,点击Wiki。![](https://help.github.com/assets/images/help/wiki/wiki_menu_link.png)
+- 4 使用wiki侧边栏,导航到你想改变的页面,然后单击右上角“编辑”。![](https://help.github.com/assets/images/help/wiki/wiki_edit_page_button.png)
+- 5 使用文本编辑器添加页面的内容。您还可以使用顶部一个所见即所得编辑器的工具栏输入文本。
+![](https://help.github.com/assets/images/help/wiki/wiki_wysiwyg.png)
+- 6 底部可输入一个描述你添加的新文件的提交消息。
+![](https://help.github.com/assets/images/help/wiki/wiki_commit_message.png)
+- 7 接着保存即可。
