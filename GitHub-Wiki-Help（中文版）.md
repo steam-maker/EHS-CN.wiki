@@ -50,3 +50,25 @@
 
 ![](https://help.github.com/assets/images/help/wiki/wiki_commit_message.png)
 - 7 接着保存即可。
+
+#创建一个页脚
+wiki页脚包含额外的信息,比如版权日期、创造性的许可,或贡献的信息。
+- 1 在页面的右上角,点击你的资料头像，接着点击“your profile”。
+
+![](https://help.github.com/assets/images/help/profile/top_right_avatar.png)
+- 2 在你的个人资料页面上,单击“Repositories”选项卡,然后单击您的需要添加footer的储存库的名称。
+
+![](https://help.github.com/assets/images/help/profile/profile_repositories_tab.png)
+- 3 点击“wiki”选项卡，在页面的底部,可添加一个自定义页脚。
+
+![](https://help.github.com/assets/images/help/wiki/wiki_add_footer.png)
+- 4 自定义页脚可以包含GitHub支持的任何标记,。默认选择是Markdown,但您可以使用“编辑模式”下拉菜单切换到另一标记语言。
+
+![](https://help.github.com/assets/images/help/wiki/wiki_dropdown_markup.gif)
+- 5 使用文本编辑器填写你希望的页脚内容。您还可以使用wiki工具栏在顶部的一个图形所见即所得编辑器输入文本。
+
+![](https://help.github.com/assets/images/help/wiki/wiki_wysiwyg.png)
+- 6 输入一个描述页脚的添加提交消息。
+
+![](https://help.github.com/assets/images/help/wiki/wiki_commit_message.png)
+- 7 点击保存即可
