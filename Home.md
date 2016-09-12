@@ -1,4 +1,3 @@
 - [GitHub Wiki Help](https://help.github.com/categories/wiki/) ([中文版](https://github.com/steam-maker/EHS-CN/wiki/GitHub-Wiki-Help%EF%BC%88%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89))
 - [Pro Git 第二版，简体中文](https://github.com/steam-maker/EHS-CN/wiki/Pro-Git-%E7%AC%AC%E4%BA%8C%E7%89%88%EF%BC%8C%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
 - [Markdown句法](https://github.com/steam-maker/EHS-CN/wiki/Markdown%E5%8F%A5%E6%B3%95)
-- [Git教程](https://github.com/steam-maker/EHS-CN/wiki/Git%E6%95%99%E7%A8%8B)
